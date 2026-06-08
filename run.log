@@ -1,0 +1,59 @@
+2026-06-08 17:40:20 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 17:40:20 | INFO | Set random seed to 42
+2026-06-08 17:40:20 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 17:40:20 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 17:40:20 | INFO | Wrote metrics to metrics.json
+2026-06-08 17:40:20 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=9.495
+2026-06-08 17:47:59 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 17:47:59 | INFO | Set random seed to 42
+2026-06-08 17:47:59 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 17:47:59 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 17:47:59 | INFO | Wrote metrics to metrics.json
+2026-06-08 17:47:59 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=9.572
+2026-06-08 18:18:46 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:18:46 | INFO | Set random seed to 42
+2026-06-08 18:18:46 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 18:18:46 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 18:18:46 | INFO | Wrote metrics to metrics.json
+2026-06-08 18:18:46 | ERROR | Unexpected error during pipeline run
+Traceback (most recent call last):
+  File "/Users/jeevanshu/Documents/minimal MLOps-style batch job/run.py", line 199, in run_pipeline
+    metrics["signal_rate"],
+    ~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'signal_rate'
+2026-06-08 18:18:59 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:18:59 | INFO | Set random seed to 42
+2026-06-08 18:18:59 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 18:18:59 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 18:18:59 | INFO | Wrote metrics to metrics.json
+2026-06-08 18:18:59 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=20.903
+2026-06-08 18:21:13 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:21:13 | INFO | Set random seed to 42
+2026-06-08 18:21:13 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 18:21:13 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 18:21:13 | INFO | Wrote metrics to metrics.json
+2026-06-08 18:21:13 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=13.885
+2026-06-08 18:23:26 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:23:26 | INFO | Set random seed to 42
+2026-06-08 18:23:26 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 18:23:26 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 18:23:26 | INFO | Wrote metrics to metrics.json
+2026-06-08 18:23:26 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=10.046
+2026-06-08 18:41:27 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:41:27 | INFO | Set random seed to 42
+2026-06-08 18:41:27 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 18:41:27 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 18:41:27 | INFO | Wrote metrics to metrics.json
+2026-06-08 18:41:27 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=9.713
+2026-06-08 18:41:47 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:41:47 | INFO | Set random seed to 42
+2026-06-08 18:41:47 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 18:41:47 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 18:41:47 | INFO | Wrote metrics to metrics.json
+2026-06-08 18:41:47 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=11.847
+2026-06-08 19:37:33 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 19:37:33 | INFO | Set random seed to 42
+2026-06-08 19:37:33 | INFO | Loaded dataset rows=10000 columns=['date', 'open', 'high', 'low', 'close', 'volume']
+2026-06-08 19:37:33 | INFO | Computed rolling mean (window=5); valid signal rows=9996/10000
+2026-06-08 19:37:33 | INFO | Wrote metrics to metrics.json
+2026-06-08 19:37:33 | INFO | Run complete rows_processed=10000 signal_rate=0.5058 latency_ms=9.239

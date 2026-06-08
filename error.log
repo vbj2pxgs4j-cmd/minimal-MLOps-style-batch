@@ -1,0 +1,13 @@
+2026-06-08 18:29:46 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:29:46 | INFO | Set random seed to 42
+2026-06-08 18:29:46 | ERROR | Pipeline failed: Input file not found: missing.csv
+2026-06-08 18:30:29 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:30:29 | INFO | Set random seed to 42
+2026-06-08 18:30:29 | ERROR | Pipeline failed: Input file not found: missing.csv
+2026-06-08 18:34:48 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:34:48 | INFO | Set random seed to 42
+2026-06-08 18:34:48 | ERROR | Pipeline failed: Input file not found: missing.csv
+2026-06-08 18:46:21 | INFO | Loaded config version=v1 seed=42 window=5
+2026-06-08 18:46:21 | INFO | Set random seed to 42
+2026-06-08 18:46:21 | ERROR | Pipeline failed: Input file not found: missing.csv
+2026-06-08 18:46:21 | INFO | Wrote metrics to error_metrics.json
